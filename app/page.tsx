@@ -2998,7 +2998,8 @@ export default function App() {
         </div>
 
         <div className="border-t border-[#24211D] py-5 px-4 sm:px-6 text-center text-[11px] text-[#8E8679]">
-          © {new Date().getFullYear()} Foshan Furniture Hub · www.foshanfurniturehub.store · Sales@foshanfurniturehub.store
+          © 2026 Foshan Furniture Hub · www.foshanfurniturehub.store · Sales@foshanfurniturehub.store
+
         </div>
       </footer>
     </div>
