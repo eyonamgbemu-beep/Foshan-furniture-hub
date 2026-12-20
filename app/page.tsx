@@ -335,6 +335,27 @@ const FAQS = [
     a: "Once an order is created in our system, you can visit Track Your Order and enter your order number and registered email address to view confirmed milestone updates.",
   },
 ];
+type CatalogProduct = {
+  id: string;
+  name: string;
+  category: string;
+  subCategory?: string;
+  collection?: string;
+  priceUSD: number;
+  promoPriceUSD?: number;
+  wholesalePriceUSD: number | null;
+  moq?: number;
+  customQuoteOnly?: boolean;
+  images?: string[];
+  [key: string]: unknown;
+};
+
+type CartEntry = CatalogProduct & {
+  qty: number;
+  unitUSD?: number;
+};
+
+type DrawerKind = "cart" | "wishlist" | "compare" | null;
 
 export default function App() {
   const [page, setPage] = useState("home");
@@ -342,6 +363,8 @@ export default function App() {
   const [products, setProducts] = useState(INITIAL_PRODUCTS);
   const [enquiries, setEnquiries] = useState(INITIAL_ENQUIRIES);
   const [orders, setOrders] = useState(INITIAL_ORDERS);
+  const [wishlist, setWishlist] = useState<string[]>([]);
+  const [compareIds, setCompareIds] = useState<string[]>([]);
 
   const [heroHeadline, setHeroHeadline] = useState("Exceptional Living. Sourced From China.");
   const [heroSubtext, setHeroSubtext] = useState(
@@ -353,17 +376,19 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState("");
   const [priceMode, setPriceMode] = useState("retail");
   const [sortBy, setSortBy] = useState("featured");
-  const [activeProduct, setActiveProduct] = useState(null);
+  const [activeProduct, setActiveProduct] = useState<CatalogProduct | null>(null);
 
-  const [cart, setCart] = useState([]);
-  const [wishlist, setWishlist] = useState(["FFH-LR-001"]);
-  const [compareIds, setCompareIds] = useState(["FFH-LR-001", "FFH-DN-002"]);
-  const [drawerOpen, setDrawerOpen] = useState(null);
+
+  const [cart, setCart] = useState<CartEntry[]>([]);
+const [drawerOpen, setDrawerOpen] = useState<DrawerKind>(null);
+const [quoteSubmittedRef, setQuoteSubmittedRef] = useState<string | null>(null);
+
+
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const [quoteModalOpen, setQuoteModalOpen] = useState(false);
   const [quoteDefaultProduct, setQuoteDefaultProduct] = useState("");
-  const [quoteSubmittedRef, setQuoteSubmittedRef] = useState(null);
+  
   const [quoteForm, setQuoteForm] = useState({
     productName: "",
     customerName: "",
@@ -2951,7 +2976,7 @@ export default function App() {
             <div className="uppercase tracking-widest text-[#FAF8F5] font-semibold mb-3">
               Navigation
             </div>
-            {[
+            {([
               ["Home", () => navigateTo("home")],
               ["Furniture Catalogue", () => navigateTo("catalogue", { category: "All" })],
               ["Luxury Interiors", () => navigateTo("projects")],
@@ -2959,7 +2984,10 @@ export default function App() {
               ["About Us", () => navigateTo("about")],
               ["Contact & FAQ", () => navigateTo("contact")],
               ["Admin Dashboard", () => navigateTo("admin")],
-            ].map(([label, fn]) => (
+          ] as Array<[string, () => void]>).map(([label, fn]) => (
+
+
+
               <button key={label} onClick={fn} className="block hover:text-[#C5A059] transition">
                 {label}
               </button>
