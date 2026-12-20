@@ -1,4 +1,5 @@
 "use client";
+import { CATALOG_PRODUCTS } from "./data/catalog-products";
 import React, { useState, useMemo } from "react";
 import {
   Search,
@@ -360,7 +361,7 @@ type DrawerKind = "cart" | "wishlist" | "compare" | null;
 export default function App() {
   const [page, setPage] = useState("home");
   const [currency, setCurrency] = useState("USD");
-  const [products, setProducts] = useState(INITIAL_PRODUCTS);
+  const [products, setProducts] = useState(CATALOG_PRODUCTS);
   const [enquiries, setEnquiries] = useState(INITIAL_ENQUIRIES);
   const [orders, setOrders] = useState(INITIAL_ORDERS);
   const [wishlist, setWishlist] = useState<string[]>([]);
