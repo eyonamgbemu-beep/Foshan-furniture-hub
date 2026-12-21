@@ -1,6 +1,7 @@
 "use client";
+
 import { CATALOG_PRODUCTS } from "./data/catalog-products";
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import {
   Search,
   ShoppingBag,
@@ -503,6 +504,8 @@ const [quoteSubmittedRef, setQuoteSubmittedRef] = useState<string | null>(null);
     if (product.promoPriceUSD) return product.promoPriceUSD;
     return product.priceUSD;
   };
+
+  useEffect(() => { setVisibleCount(24); }, [searchQuery, selectedCategory, selectedSubCategory]);
 
   const filteredProducts = useMemo(() => {
     let list = products.filter((p) => {
@@ -1326,7 +1329,7 @@ const [quoteSubmittedRef, setQuoteSubmittedRef] = useState<string | null>(null);
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {filteredProducts.map((p) => {
+              {filteredProducts.slice(0, visibleCount).map((p) => {
                 const displayUSD = getDisplayPriceUSD(p);
                 const isWishlisted = wishlist.includes(p.id);
                 const isCompared = compareIds.includes(p.id);
