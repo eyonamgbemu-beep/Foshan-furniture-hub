@@ -1,4 +1,7 @@
 export interface CatalogProduct {
+  priceUSD?: number;
+  promoPriceUSD?: number | null;
+  wholesalePriceUSD?: number;
   id: string;
   name: string;
   category: string;

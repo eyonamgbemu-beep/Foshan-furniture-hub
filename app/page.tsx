@@ -366,6 +366,7 @@ export default function App() {
   const [orders, setOrders] = useState(INITIAL_ORDERS);
   const [wishlist, setWishlist] = useState<string[]>([]);
   const [compareIds, setCompareIds] = useState<string[]>([]);
+  const [visibleCount, setVisibleCount] = useState(24);
 
   const [heroHeadline, setHeroHeadline] = useState("Exceptional Living. Sourced From China.");
   const [heroSubtext, setHeroSubtext] = useState(
