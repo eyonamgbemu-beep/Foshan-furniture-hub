@@ -25,7 +25,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 10000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -46,7 +46,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 11200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -67,7 +67,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 12400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -88,7 +88,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 13600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -109,7 +109,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 14800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -130,7 +130,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 16000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -151,7 +151,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 17200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -172,7 +172,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 18400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -193,7 +193,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 19600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -214,7 +214,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 20800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -235,7 +235,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 22000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -256,7 +256,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 23200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -277,7 +277,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 24400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -298,7 +298,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 25600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -319,7 +319,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 26800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -340,7 +340,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 28000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -361,7 +361,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 6050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -382,7 +382,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 6750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -403,7 +403,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 7450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -424,7 +424,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -445,7 +445,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -466,7 +466,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 9550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -487,7 +487,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 10250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -508,7 +508,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 10900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -529,7 +529,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 11600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -550,7 +550,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 12300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -571,7 +571,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 13000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -592,7 +592,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 13700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -613,7 +613,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 14400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -634,7 +634,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 15100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -655,7 +655,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 15800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -676,7 +676,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 16500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -697,7 +697,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -718,7 +718,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 9300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -739,7 +739,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 10350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -760,7 +760,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 11400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -781,7 +781,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 12450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -802,7 +802,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 13500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -823,7 +823,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 14550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -844,7 +844,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 15600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -865,7 +865,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 16650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -886,7 +886,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 17700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -907,7 +907,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 18750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -928,7 +928,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 19800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -949,7 +949,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 20850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -970,7 +970,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 21900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -991,7 +991,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 22950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1012,7 +1012,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 24000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1033,7 +1033,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1054,7 +1054,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 3950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1075,7 +1075,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 4350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1096,7 +1096,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 4750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1117,7 +1117,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 5200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1138,7 +1138,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 5600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1159,7 +1159,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 6050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1180,7 +1180,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 6450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1201,7 +1201,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 6850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1222,7 +1222,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 7300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1243,7 +1243,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 7700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1264,7 +1264,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1285,7 +1285,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1306,7 +1306,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 8950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1327,7 +1327,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 9400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1348,7 +1348,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Kitchen & Wardrobes",
     "priceUsd": 9800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1369,7 +1369,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1390,7 +1390,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1411,7 +1411,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1432,7 +1432,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1453,7 +1453,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1474,7 +1474,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1495,7 +1495,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1516,7 +1516,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1537,7 +1537,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1558,7 +1558,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1579,7 +1579,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1600,7 +1600,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1621,7 +1621,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1642,7 +1642,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1663,7 +1663,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1684,7 +1684,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1705,7 +1705,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 6950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1726,7 +1726,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 7750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1747,7 +1747,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 8550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1768,7 +1768,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 9350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1789,7 +1789,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 10150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1810,7 +1810,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 10950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1831,7 +1831,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 11750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1852,7 +1852,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 12550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1873,7 +1873,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 13350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1894,7 +1894,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 14150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1915,7 +1915,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 15000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1936,7 +1936,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 15800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1957,7 +1957,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 16600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1978,7 +1978,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 17400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -1999,7 +1999,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 18200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2020,7 +2020,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 19000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2041,7 +2041,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 1200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2062,7 +2062,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 1350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2083,7 +2083,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 1500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2104,7 +2104,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 1650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2125,7 +2125,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 1800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2146,7 +2146,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2167,7 +2167,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2188,7 +2188,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2209,7 +2209,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2230,7 +2230,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2251,7 +2251,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2272,7 +2272,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2293,7 +2293,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2314,7 +2314,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2335,7 +2335,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2356,7 +2356,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2377,7 +2377,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2398,7 +2398,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 2800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2419,7 +2419,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2440,7 +2440,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2461,7 +2461,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 3800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2482,7 +2482,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 4100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2503,7 +2503,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 4450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2524,7 +2524,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 4750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2545,7 +2545,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 5100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2566,7 +2566,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 5450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2587,7 +2587,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 5750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2608,7 +2608,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 6100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2629,7 +2629,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 6400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2650,7 +2650,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 6750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2671,7 +2671,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 7050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2692,7 +2692,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bath & Wellness",
     "priceUsd": 7400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2713,7 +2713,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 2750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2734,7 +2734,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2755,7 +2755,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2776,7 +2776,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2797,7 +2797,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2818,7 +2818,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2839,7 +2839,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2860,7 +2860,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2881,7 +2881,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2902,7 +2902,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2923,7 +2923,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2944,7 +2944,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2965,7 +2965,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -2986,7 +2986,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3007,7 +3007,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3028,7 +3028,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 8200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3049,7 +3049,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3070,7 +3070,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3091,7 +3091,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3112,7 +3112,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3133,7 +3133,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3154,7 +3154,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 8100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3175,7 +3175,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 8750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3196,7 +3196,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 9400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3217,7 +3217,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 10000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3238,7 +3238,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 10650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3259,7 +3259,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 11300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3280,7 +3280,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 11950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3301,7 +3301,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 12600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3322,7 +3322,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 13200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3343,7 +3343,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 13850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3364,7 +3364,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 14500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3385,7 +3385,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 3950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3406,7 +3406,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 4450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3427,7 +3427,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 4950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3448,7 +3448,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 5450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3469,7 +3469,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 5950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3490,7 +3490,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 6450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3511,7 +3511,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 6950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3532,7 +3532,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 7450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3553,7 +3553,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 7950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3574,7 +3574,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 8450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3595,7 +3595,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 9000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3616,7 +3616,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 9500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3637,7 +3637,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 10000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3658,7 +3658,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 10500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3679,7 +3679,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 11000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3700,7 +3700,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 11500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3721,7 +3721,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 7150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3742,7 +3742,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 8100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3763,7 +3763,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 9100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3784,7 +3784,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 10100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3805,7 +3805,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 11100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3826,7 +3826,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 12100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3847,7 +3847,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 13100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3868,7 +3868,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 14050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3889,7 +3889,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 15050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3910,7 +3910,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 16050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3931,7 +3931,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 17050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3952,7 +3952,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 18050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3973,7 +3973,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 19050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -3994,7 +3994,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 20000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4015,7 +4015,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 21000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4036,7 +4036,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Living Room",
     "priceUsd": 22000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4057,7 +4057,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4078,7 +4078,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4099,7 +4099,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4120,7 +4120,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 1850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4141,7 +4141,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4162,7 +4162,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4183,7 +4183,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4204,7 +4204,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4225,7 +4225,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4246,7 +4246,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4267,7 +4267,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4288,7 +4288,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4309,7 +4309,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4330,7 +4330,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4351,7 +4351,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4372,7 +4372,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4393,7 +4393,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 7550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4414,7 +4414,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 8450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4435,7 +4435,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 9350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4456,7 +4456,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 10250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4477,7 +4477,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 11150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4498,7 +4498,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 12050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4519,7 +4519,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 12950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4540,7 +4540,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 13850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4561,7 +4561,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 14750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4582,7 +4582,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 15650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4603,7 +4603,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 16500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4624,7 +4624,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 17400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4645,7 +4645,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 18300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4666,7 +4666,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 19200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4687,7 +4687,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 20100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4708,7 +4708,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 21000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4729,7 +4729,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 2950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4750,7 +4750,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 3350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4771,7 +4771,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 3700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4792,7 +4792,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 4100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4813,7 +4813,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 4500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4834,7 +4834,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 4900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4855,7 +4855,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 5300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4876,7 +4876,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 5650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4897,7 +4897,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 6050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4918,7 +4918,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 6450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4939,7 +4939,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 6850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4960,7 +4960,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 7250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -4981,7 +4981,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 7650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5002,7 +5002,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 8000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5023,7 +5023,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 8400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5044,7 +5044,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Bedroom",
     "priceUsd": 8800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5065,7 +5065,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 5300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5086,7 +5086,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 6000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5107,7 +5107,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 6700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5128,7 +5128,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 7450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5149,7 +5149,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 8150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5170,7 +5170,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 8850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5191,7 +5191,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 9550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5212,7 +5212,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 10300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5233,7 +5233,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 11000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5254,7 +5254,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 11700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5275,7 +5275,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 12450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5296,7 +5296,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 13150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5317,7 +5317,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 13850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5338,7 +5338,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 14550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5359,7 +5359,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 15300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5380,7 +5380,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Dining",
     "priceUsd": 16000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1577140917170-285929fb55b7?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5401,7 +5401,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5422,7 +5422,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5443,7 +5443,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5464,7 +5464,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 2950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5485,7 +5485,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5506,7 +5506,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5527,7 +5527,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 3750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5548,7 +5548,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 4000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5569,7 +5569,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 4300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5590,7 +5590,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 4550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5611,7 +5611,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 4850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5632,7 +5632,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 5100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5653,7 +5653,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 5400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5674,7 +5674,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 5650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5695,7 +5695,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 5950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5716,7 +5716,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Furniture",
     "priceUsd": 6200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5737,7 +5737,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 17400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5758,7 +5758,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 19450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5779,7 +5779,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 21500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5800,7 +5800,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 23500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5821,7 +5821,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 25550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5842,7 +5842,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 27600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5863,7 +5863,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 29650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5884,7 +5884,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 31700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5905,7 +5905,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 33700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5926,7 +5926,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 35750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5947,7 +5947,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 37800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5968,7 +5968,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 39850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -5989,7 +5989,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 41900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6010,7 +6010,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 43900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6031,7 +6031,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 45950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6052,7 +6052,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 48000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6073,7 +6073,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6094,7 +6094,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 4000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6115,7 +6115,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 4500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6136,7 +6136,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 5000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6157,7 +6157,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 5500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6178,7 +6178,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 6000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6199,7 +6199,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 6500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6220,7 +6220,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 7000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6241,7 +6241,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 7500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6262,7 +6262,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 8000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6283,7 +6283,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 8500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6304,7 +6304,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 9000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6325,7 +6325,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 9500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6346,7 +6346,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 10000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6367,7 +6367,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 10500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6388,7 +6388,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Office & Study",
     "priceUsd": 11000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6409,7 +6409,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 2300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6430,7 +6430,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 2600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6451,7 +6451,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 2900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6472,7 +6472,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6493,7 +6493,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6514,7 +6514,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 3800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6535,7 +6535,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6556,7 +6556,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6577,7 +6577,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6598,7 +6598,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6619,7 +6619,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6640,7 +6640,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6661,7 +6661,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6682,7 +6682,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6703,7 +6703,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6724,7 +6724,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6745,7 +6745,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6766,7 +6766,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 4800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6787,7 +6787,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6808,7 +6808,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 5900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6829,7 +6829,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 6450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6850,7 +6850,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6871,7 +6871,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 7550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6892,7 +6892,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 8100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6913,7 +6913,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 8650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6934,7 +6934,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 9200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6955,7 +6955,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 9750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6976,7 +6976,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 10300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -6997,7 +6997,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 10850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7018,7 +7018,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 11400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7039,7 +7039,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 11950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7060,7 +7060,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Storage & Bars",
     "priceUsd": 12500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7081,7 +7081,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7102,7 +7102,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7123,7 +7123,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7144,7 +7144,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7165,7 +7165,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7186,7 +7186,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7207,7 +7207,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 4300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7228,7 +7228,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 4650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7249,7 +7249,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 5000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7270,7 +7270,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 5350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7291,7 +7291,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 5700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7312,7 +7312,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 6050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7333,7 +7333,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 6450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7354,7 +7354,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 6800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7375,7 +7375,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 7150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7396,7 +7396,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 7500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7417,7 +7417,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 1450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7438,7 +7438,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 1650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7459,7 +7459,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 1850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7480,7 +7480,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7501,7 +7501,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7522,7 +7522,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7543,7 +7543,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7564,7 +7564,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 2900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7585,7 +7585,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7606,7 +7606,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7627,7 +7627,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7648,7 +7648,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7669,7 +7669,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 3950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7690,7 +7690,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 4200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7711,7 +7711,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 4400,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7732,7 +7732,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 4600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7753,7 +7753,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 6900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7774,7 +7774,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 8150,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7795,7 +7795,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 9450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7816,7 +7816,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 10700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7837,7 +7837,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 12000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7858,7 +7858,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 13250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7879,7 +7879,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 14550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7900,7 +7900,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 15800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7921,7 +7921,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 17100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7942,7 +7942,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 18350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7963,7 +7963,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 19650,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -7984,7 +7984,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 20900,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8005,7 +8005,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 22200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8026,7 +8026,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 23450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8047,7 +8047,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 24750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8068,7 +8068,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Smart Home",
     "priceUsd": 26000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8089,7 +8089,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 54050,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8110,7 +8110,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 60100,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8131,7 +8131,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 66200,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8152,7 +8152,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 72250,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8173,7 +8173,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 78300,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8194,7 +8194,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 84350,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8215,7 +8215,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 90450,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8236,7 +8236,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 96500,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8257,7 +8257,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 102550,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8278,7 +8278,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 108600,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8299,7 +8299,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 114700,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8320,7 +8320,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 120750,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8341,7 +8341,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 126800,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8362,7 +8362,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 132850,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8383,7 +8383,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 138950,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
@@ -8404,7 +8404,7 @@ export const CATALOG_PRODUCTS: CatalogProduct[] = [
     "subCategory": "Packages",
     "priceUsd": 145000,
     "images": [
-      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80"
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
     ],
     "colours": [
       "Warm Ivory",
