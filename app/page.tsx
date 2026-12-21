@@ -512,13 +512,15 @@ const [quoteSubmittedRef, setQuoteSubmittedRef] = useState<string | null>(null);
       const catMatch = selectedCategory === "All" || p.category === selectedCategory;
       const subMatch = selectedSubCategory === "All" || p.subCategory === selectedSubCategory;
       const q = searchQuery.trim().toLowerCase();
-      const searchMatch =
-        !q ||
-        p.name.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        p.materials.join(" ").toLowerCase().includes(q) ||
-        p.description.toLowerCase().includes(q);
-      return catMatch && subMatch && searchMatch;
+      const materialsText = Array.isArray(p?.materials) ? p.materials.join(" ") : String(p?.materials ?? "");
+    const searchMatch =
+      !q ||
+      String(p?.name ?? "").toLowerCase().includes(q) ||
+      String(p?.category ?? "").toLowerCase().includes(q) ||
+      String(p?.subCategory ?? "").toLowerCase().includes(q) ||
+      materialsText.toLowerCase().includes(q) ||
+      String(p?.description ?? "").toLowerCase().includes(q);
+    return catMatch && subMatch && searchMatch;
     });
 
     if (sortBy === "price-asc") {
